@@ -1,0 +1,2 @@
+# Where Do I Put The Downloaded Code?
+- If you are on a Mac and take this class a Barrington High School there should be a folder on your Desktop called CompProg2 inside of that there should be a folder called Karel J Robot. Thats it!
